@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 60427565,
       "digest": "sha256:a323ef6064a1197c2e677a62f6313214984a036e687af11d1ac0478b23e5b89a",
-      "download_count": 112,
+      "download_count": 1104,
       "created_at": "2026-11-28T07:11:10Z",
       "updated_at": "2026-11-28T07:11:42Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.1.7/jcode-linux-x86_64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:410b175cffbdf5553302e80888e13479b1ae1ff1f636d9139f804c24ebf3fae2",
-      "download_count": 103,
+      "download_count": 981,
       "created_at": "2026-11-28T07:11:11Z",
       "updated_at": "2026-11-28T07:11:11Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.1.7/SHA256SUMS"
