@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/1jehuang/jcode/releases/463117087",
-  "assets_url": "https://api.github.com/repos/1jehuang/jcode/releases/463117087/assets",
-  "upload_url": "https://uploads.github.com/repos/1jehuang/jcode/releases/463117087/assets{?name,label}",
-  "html_url": "https://github.com/1jehuang/jcode/releases/tag/v1.1.9",
-  "id": 463117087,
+  "url": "https://api.github.com/repos/1jehuang/jcode/releases/463419982",
+  "assets_url": "https://api.github.com/repos/1jehuang/jcode/releases/463419982/assets",
+  "upload_url": "https://uploads.github.com/repos/1jehuang/jcode/releases/463419982/assets{?name,label}",
+  "html_url": "https://github.com/1jehuang/jcode/releases/tag/v1.2.4",
+  "id": 463419982,
   "author": {
     "login": "1jehuang",
     "id": 94247773,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQz8JRs4bmpsf",
-  "tag_name": "v1.1.9",
-  "target_commitish": "26b2658860ac56d3c8b0ffbd2780a4035fe714a4",
-  "name": "jcode v1.1.9 · Linux + macOS",
+  "node_id": "RE_kwDOQz8JRs4bnzpO",
+  "tag_name": "v1.2.4",
+  "target_commitish": "2d4097806adc728420ef89c9079879a20e0e2ccf",
+  "name": "jcode v1.2.4 · Linux",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-30T08:55:12Z",
-  "updated_at": "2026-11-30T09:00:52Z",
-  "published_at": "2026-11-30T09:00:43Z",
+  "created_at": "2026-11-30T13:31:28Z",
+  "updated_at": "2026-11-30T13:36:24Z",
+  "published_at": "2026-11-30T13:36:21Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/1jehuang/jcode/releases/assets/811914366",
-      "id": 811914366,
-      "node_id": "RA_kwDOQz8JRs4wZNR-",
+      "url": "https://api.github.com/repos/1jehuang/jcode/releases/assets/812827938",
+      "id": 812827938,
+      "node_id": "RA_kwDOQz8JRs4wcsUi",
       "name": "jcode-linux-x86_64.tar.gz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 60693563,
-      "digest": "sha256:d6735105497ab01b50f33925aacd08b2b48e27904bf6f3e126b97b71e9e8bfe3",
-      "download_count": 101,
-      "created_at": "2026-11-30T09:00:16Z",
-      "updated_at": "2026-11-30T09:00:39Z",
-      "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.1.9/jcode-linux-x86_64.tar.gz"
+      "size": 60811550,
+      "digest": "sha256:2241e88a6af220ad5bb837b7af9024c59d96f983d4f5ffceca7a532c4b1675c9",
+      "download_count": 878,
+      "created_at": "2026-11-30T13:35:58Z",
+      "updated_at": "2026-11-30T13:36:17Z",
+      "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.2.4/jcode-linux-x86_64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/1jehuang/jcode/releases/assets/811914365",
-      "id": 811914365,
-      "node_id": "RA_kwDOQz8JRs4wZNR9",
+      "url": "https://api.github.com/repos/1jehuang/jcode/releases/assets/812827944",
+      "id": 812827944,
+      "node_id": "RA_kwDOQz8JRs4wcsUo",
       "name": "SHA256SUMS",
       "label": "",
       "uploader": {
@@ -102,14 +102,14 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 92,
-      "digest": "sha256:7859c76b8ecb5220ff2630f0640714426e9fd15a30870f96e130a10d886f8c16",
-      "download_count": 108,
-      "created_at": "2026-11-30T09:00:16Z",
-      "updated_at": "2026-11-30T09:00:17Z",
-      "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.1.9/SHA256SUMS"
+      "digest": "sha256:f28a31e8f4a1ac31d06ad62155aa753b89011cf531cbf68c2228528163a96938",
+      "download_count": 827,
+      "created_at": "2026-11-30T13:35:58Z",
+      "updated_at": "2026-11-30T13:35:59Z",
+      "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.2.4/SHA256SUMS"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/1jehuang/jcode/tarball/v1.1.9",
-  "zipball_url": "https://api.github.com/repos/1jehuang/jcode/zipball/v1.1.9",
-  "body": "Portable Linux x86_64 self-dev build of 26b2658860ac56d3c8b0ffbd2780a4035fe714a4.\n\n## Highlights\n\n- tui: render voice transcription waveform with 2x Braille dot bars\n- docs: update weekly stars chart\n- Revert \"style(tui): add neon magenta double-line composer border\"\n- Revert \"fix(tui): clip ASCII composer badge within border width\"\n- fix(tui): clip ASCII composer badge within border width\n- style(tui): add neon magenta double-line composer border\n- feat(serverless-tui): add Clients tab listing live connected TUI and worker clients\n- feat(serverless): add POST /v1/auth/exchange and /v1/vault/import for Jcode account BYOK auth\n\n## Bundled changes\n\n[View all 25 commits](https://github.com/1jehuang/jcode/compare/cfaa54d4b1a3cb1e9794164c2f2bc9c9c5dd3acf...26b2658860ac56d3c8b0ffbd2780a4035fe714a4)\n- fix(serverless): protect /v1/admin/status with admin token, add DoS/rate limits, and support HTTPS in dashboard\n- style(tui): subtle muted lavender styling and spacing for serverless overscroll badge\n- tui: support native Ctrl+Alt+H/L word navigation\n- feat(serverless): add capability-based client negotiation (X-Jcode-Capabilities)\n- feat(serverless): add jcode server serverless-gateway and exec-worker --connect CLI\n- feat(tui): show serverless runtime badge in overscroll status line\n- Remove the open tool\n- test(serverless): prove multi-tenant concurrent reverse-worker and agent turn isolation\n- feat(cli): add --serverless flag to auto-tunnel to runtime-1 with local exec-worker\n- chore(serverless-tui): match runtime-\\* EC2 host tag\n- feat(serverless): expose live host CPU/RAM/Disk metrics and render bars in dashboard\n- feat(serverless-tui): poll live gateway every 1s and AWS EC2 host every 15s in background\n- chore(serverless-tui): point desktop launcher at live EC2 runtime\n- feat(serverless-tui): show live AWS EC2 host status in Runtime panel\n- fix(serverless): drop MutexGuard before await and add jcode-serverless-dashboard.desktop launcher\n- telemetry-worker: add daily\\_user\\_model\\_usage\\_v2 per-user spend rollup\n- feat(serverless): add /v1/admin/status telemetry and jcode-serverless-tui terminal dashboard\n\n<!-- jcode-discord-part:v1.1.9:1f47be8974b1bbaf713215091af6e66e3bacaf49a00e08a0904ab827445d96e3:1:sent:1576885688132051026 -->\n\n<!-- jcode-discord-part:v1.1.9:1f47be8974b1bbaf713215091af6e66e3bacaf49a00e08a0904ab827445d96e3:2:sent:1576885704959594497 -->\n\n<!-- jcode-discord-announced:v1.1.9 -->\n"
+  "tarball_url": "https://api.github.com/repos/1jehuang/jcode/tarball/v1.2.4",
+  "zipball_url": "https://api.github.com/repos/1jehuang/jcode/zipball/v1.2.4",
+  "body": "Portable Linux x86_64 self-dev build of 2d4097806adc728420ef89c9079879a20e0e2ccf.\n\n## Highlights\n\n- Clear stale goal cannot\\_complete when resuming or adding work\n- feat(serverless-tui): add explicit session counts and per-component RAM profile breakdown\n- feat(serverless-tui): show runtime version and last-updated age in dashboard header\n- feat(serverless-tui): add live BYOK Vault tab backed by AuthProxy /v1/vault/summary\n\n## Bundled changes\n\n[View all 4 commits](https://github.com/1jehuang/jcode/compare/5844181c3cf3707782a1286c5c54ebf06fb66e59...2d4097806adc728420ef89c9079879a20e0e2ccf)\n\n<!-- jcode-discord-announced:v1.2.4 -->\n"
 }
