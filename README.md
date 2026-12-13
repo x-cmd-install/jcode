@@ -14,14 +14,14 @@ x install jcode
 
 ## Code insight
 
-Total: **1,069,164** lines of code across **3104** files in the top 5 languages.
+Total: **1,071,511** lines of code across **3123** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 975,496 | 30,927 | 75,410 | 2630 |
-| Python | 40,100 | 1,263 | 5,149 | 190 |
-| Json | 17,765 | 0 | 0 | 151 |
-| Sh | 11,296 | 1,516 | 1,250 | 98 |
+| Rust | 977,398 | 30,967 | 75,531 | 2643 |
+| Python | 40,276 | 1,281 | 5,177 | 193 |
+| Json | 17,806 | 0 | 0 | 153 |
+| Sh | 11,317 | 1,517 | 1,250 | 99 |
 | JavaScript | 8,421 | 671 | 673 | 35 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,069,164** lines of code across **3104** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.7.0` (2026-12-12)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 22,525 · **Forks**: 2,663 · **Open issues**: 1,726 · **Contributors**: 56
+- **Stars**: 22,557 · **Forks**: 2,666 · **Open issues**: 1,727 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 247 · **Merged PRs**: 220 · **Open PRs**: 400 · **Closed issues**: 972 · **Open issues**: 754 · **Commits**: 13192
+- **Releases**: 247 · **Merged PRs**: 220 · **Open PRs**: 401 · **Closed issues**: 972 · **Open issues**: 755 · **Commits**: 13232
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 42 | 2 | 250 | 48 | 175 | 1396 |
-| last60d | 2026-10-13 | 56 | 10 | 322 | 148 | 252 | 2960 |
-| 90d | 2026-09-13 | 71 | 119 | 400 | 309 | 372 | 3836 |
-| last180d | 2026-06-15 | 100 | 214 | 400 | 738 | 704 | 8552 |
-| 360d | 2025-12-17 | 100 | 220 | 400 | 972 | 754 | 14852 |
-| last720d | 2024-12-22 | 100 | 220 | 400 | 972 | 754 | 13192 |
+| 30d | 2026-11-13 | 41 | 2 | 245 | 48 | 173 | 861 |
+| last60d | 2026-10-14 | 56 | 10 | 321 | 138 | 249 | 2476 |
+| 90d | 2026-09-14 | 71 | 115 | 398 | 305 | 368 | 3682 |
+| last180d | 2026-06-16 | 100 | 214 | 401 | 738 | 704 | 8477 |
+| 360d | 2025-12-18 | 100 | 220 | 401 | 972 | 755 | 14892 |
+| last720d | 2024-12-23 | 100 | 220 | 401 | 972 | 755 | 13232 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for jcode lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:33:25Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:08:26Z._
