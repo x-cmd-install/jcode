@@ -14,9 +14,9 @@
   srcname: jcode-bin
   binname: jcode-bin
   visiblename: jcode-bin
-  version: 1.0.3
-  origversion: 1.0.3-1
-  status: outdated
+  version: 1.8.0
+  origversion: 1.8.0-1
+  status: newest
   summary: AI coding agent powered by Claude and ChatGPT
   maintainers:
     - 1jehuang@aur
@@ -25,14 +25,14 @@
 - repo: chocolatey
   binname: jcode
   visiblename: jcode
-  version: 1.0.3
+  version: 1.7.0
   origversion: null
   status: outdated
   summary: High-performance coding agent harness written in Rust
 - repo: homebrew
   srcname: jcode
   visiblename: jcode
-  version: 1.1.8
+  version: 1.8.0
   origversion: null
   status: newest
   summary: AI coding agent harness for the terminal
@@ -40,8 +40,8 @@
   subrepo: main
   binname: jcode
   visiblename: jcode
-  version: 1.0.3
+  version: 1.8.0
   origversion: null
-  status: outdated
+  status: newest
   licenses:
     - MIT
