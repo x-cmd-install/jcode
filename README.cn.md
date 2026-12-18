@@ -14,13 +14,13 @@ x install jcode
 
 ## 代码洞察
 
-合计: **1,110,691** 行代码（覆盖前 5 种语言、共 **3256** 个文件）。
+合计: **1,118,280** 行代码（覆盖前 5 种语言、共 **3288** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 1,016,483 | 31,846 | 77,400 | 2774 |
-| Python | 40,120 | 1,300 | 5,184 | 192 |
-| Json | 17,858 | 0 | 0 | 155 |
+| Rust | 1,023,883 | 32,037 | 77,705 | 2803 |
+| Python | 40,173 | 1,300 | 5,194 | 193 |
+| Json | 17,945 | 0 | 0 | 157 |
 | Sh | 11,344 | 1,519 | 1,250 | 100 |
 | JavaScript | 8,421 | 671 | 673 | 35 |
 
@@ -32,44 +32,44 @@ x install jcode
 
 ## 发布
 
-- **最新版本**: `v1.9.0` (2026-12-15)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v1.10.0` (2026-12-17)
+- **最近提交**: 2026-12-18
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 22,662 · **Fork**: 2,681 · **开放 issue**: 1,735 · **贡献者**: 58
+- **Star**: 22,670 · **Fork**: 2,683 · **开放 issue**: 1,743 · **贡献者**: 58
 
 ## 累计统计
 
-- **发布数**: 249 · **已合并 PR**: 220 · **开放 PR**: 394 · **已关闭 issue**: 982 · **开放 issue**: 753 · **提交数**: 13555
+- **发布数**: 250 · **已合并 PR**: 220 · **开放 PR**: 379 · **已关闭 issue**: 987 · **开放 issue**: 756 · **提交数**: 13648
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 43 | 2 | 234 | 53 | 155 | 1186 |
-| last60d | 2026-10-18 | 55 | 6 | 310 | 138 | 237 | 2801 |
-| 90d | 2026-09-18 | 73 | 109 | 384 | 300 | 360 | 4007 |
-| last180d | 2026-06-20 | 100 | 214 | 394 | 743 | 701 | 8802 |
-| 360d | 2025-12-22 | 100 | 220 | 394 | 982 | 753 | 15217 |
-| last720d | 2024-12-27 | 100 | 220 | 394 | 982 | 753 | 13555 |
+| 30d | 2026-11-18 | 43 | 2 | 217 | 58 | 153 | 1278 |
+| last60d | 2026-10-19 | 56 | 6 | 294 | 139 | 239 | 2893 |
+| 90d | 2026-09-19 | 74 | 103 | 363 | 297 | 360 | 4099 |
+| last180d | 2026-06-21 | 100 | 214 | 379 | 746 | 704 | 8894 |
+| 360d | 2025-12-23 | 100 | 220 | 379 | 987 | 756 | 15309 |
+| last720d | 2024-12-28 | 100 | 220 | 379 | 987 | 756 | 13648 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [jcode-freebsd-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-freebsd-x86_64.tar.gz) | 64.8 MiB | `native/linux/x64` |
-| [jcode-linux-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-linux-aarch64.tar.gz) | 72.1 MiB | `native/linux/arm64` |
-| [jcode-linux-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-linux-x86_64.tar.gz) | 62.9 MiB | `native/linux/x64` |
-| [jcode-macos-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-macos-aarch64.tar.gz) | 60.8 MiB | `native/darwin/arm64` |
-| [jcode-macos-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-macos-x86_64.tar.gz) | 66.1 MiB | `native/darwin/x64` |
-| [jcode-windows-aarch64.exe](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-aarch64.exe) | 127.0 MiB | `native/win/arm64` |
-| [jcode-windows-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-aarch64.tar.gz) | 49.2 MiB | `native/win/arm64` |
-| [jcode-windows-x86_64.exe](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-x86_64.exe) | 162.7 MiB | `native/win/x64` |
-| [jcode-windows-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-x86_64.tar.gz) | 56.1 MiB | `native/win/x64` |
-| [release-provenance.json](https://github.com/1jehuang/jcode/releases/download/v1.9.0/release-provenance.json) | 525 B | `other` |
-| [SHA256SUMS](https://github.com/1jehuang/jcode/releases/download/v1.9.0/SHA256SUMS) | 926 B | `other` |
+| [jcode-freebsd-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-freebsd-x86_64.tar.gz) | 65.4 MiB | `native/linux/x64` |
+| [jcode-linux-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-linux-aarch64.tar.gz) | 72.7 MiB | `native/linux/arm64` |
+| [jcode-linux-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-linux-x86_64.tar.gz) | 63.4 MiB | `native/linux/x64` |
+| [jcode-macos-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-macos-aarch64.tar.gz) | 61.3 MiB | `native/darwin/arm64` |
+| [jcode-macos-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-macos-x86_64.tar.gz) | 66.6 MiB | `native/darwin/x64` |
+| [jcode-windows-aarch64.exe](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-aarch64.exe) | 128.0 MiB | `native/win/arm64` |
+| [jcode-windows-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-aarch64.tar.gz) | 49.6 MiB | `native/win/arm64` |
+| [jcode-windows-x86_64.exe](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-x86_64.exe) | 163.8 MiB | `native/win/x64` |
+| [jcode-windows-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-x86_64.tar.gz) | 56.5 MiB | `native/win/x64` |
+| [release-provenance.json](https://github.com/1jehuang/jcode/releases/download/v1.10.0/release-provenance.json) | 526 B | `other` |
+| [SHA256SUMS](https://github.com/1jehuang/jcode/releases/download/v1.10.0/SHA256SUMS) | 926 B | `other` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ jcode 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T10:27:41Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T06:30:08Z._

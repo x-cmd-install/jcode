@@ -14,13 +14,13 @@ x install jcode
 
 ## Code insight
 
-Total: **1,110,691** lines of code across **3256** files in the top 5 languages.
+Total: **1,118,280** lines of code across **3288** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,016,483 | 31,846 | 77,400 | 2774 |
-| Python | 40,120 | 1,300 | 5,184 | 192 |
-| Json | 17,858 | 0 | 0 | 155 |
+| Rust | 1,023,883 | 32,037 | 77,705 | 2803 |
+| Python | 40,173 | 1,300 | 5,194 | 193 |
+| Json | 17,945 | 0 | 0 | 157 |
 | Sh | 11,344 | 1,519 | 1,250 | 100 |
 | JavaScript | 8,421 | 671 | 673 | 35 |
 
@@ -32,44 +32,44 @@ Total: **1,110,691** lines of code across **3256** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.9.0` (2026-12-15)
-- **Last commit**: 2026-12-17
+- **Latest**: `v1.10.0` (2026-12-17)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 22,662 · **Forks**: 2,681 · **Open issues**: 1,735 · **Contributors**: 58
+- **Stars**: 22,670 · **Forks**: 2,683 · **Open issues**: 1,743 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 249 · **Merged PRs**: 220 · **Open PRs**: 394 · **Closed issues**: 982 · **Open issues**: 753 · **Commits**: 13555
+- **Releases**: 250 · **Merged PRs**: 220 · **Open PRs**: 379 · **Closed issues**: 987 · **Open issues**: 756 · **Commits**: 13648
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 43 | 2 | 234 | 53 | 155 | 1186 |
-| last60d | 2026-10-18 | 55 | 6 | 310 | 138 | 237 | 2801 |
-| 90d | 2026-09-18 | 73 | 109 | 384 | 300 | 360 | 4007 |
-| last180d | 2026-06-20 | 100 | 214 | 394 | 743 | 701 | 8802 |
-| 360d | 2025-12-22 | 100 | 220 | 394 | 982 | 753 | 15217 |
-| last720d | 2024-12-27 | 100 | 220 | 394 | 982 | 753 | 13555 |
+| 30d | 2026-11-18 | 43 | 2 | 217 | 58 | 153 | 1278 |
+| last60d | 2026-10-19 | 56 | 6 | 294 | 139 | 239 | 2893 |
+| 90d | 2026-09-19 | 74 | 103 | 363 | 297 | 360 | 4099 |
+| last180d | 2026-06-21 | 100 | 214 | 379 | 746 | 704 | 8894 |
+| 360d | 2025-12-23 | 100 | 220 | 379 | 987 | 756 | 15309 |
+| last720d | 2024-12-28 | 100 | 220 | 379 | 987 | 756 | 13648 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jcode-freebsd-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-freebsd-x86_64.tar.gz) | 64.8 MiB | `native/linux/x64` |
-| [jcode-linux-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-linux-aarch64.tar.gz) | 72.1 MiB | `native/linux/arm64` |
-| [jcode-linux-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-linux-x86_64.tar.gz) | 62.9 MiB | `native/linux/x64` |
-| [jcode-macos-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-macos-aarch64.tar.gz) | 60.8 MiB | `native/darwin/arm64` |
-| [jcode-macos-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-macos-x86_64.tar.gz) | 66.1 MiB | `native/darwin/x64` |
-| [jcode-windows-aarch64.exe](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-aarch64.exe) | 127.0 MiB | `native/win/arm64` |
-| [jcode-windows-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-aarch64.tar.gz) | 49.2 MiB | `native/win/arm64` |
-| [jcode-windows-x86_64.exe](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-x86_64.exe) | 162.7 MiB | `native/win/x64` |
-| [jcode-windows-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.9.0/jcode-windows-x86_64.tar.gz) | 56.1 MiB | `native/win/x64` |
-| [release-provenance.json](https://github.com/1jehuang/jcode/releases/download/v1.9.0/release-provenance.json) | 525 B | `other` |
-| [SHA256SUMS](https://github.com/1jehuang/jcode/releases/download/v1.9.0/SHA256SUMS) | 926 B | `other` |
+| [jcode-freebsd-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-freebsd-x86_64.tar.gz) | 65.4 MiB | `native/linux/x64` |
+| [jcode-linux-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-linux-aarch64.tar.gz) | 72.7 MiB | `native/linux/arm64` |
+| [jcode-linux-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-linux-x86_64.tar.gz) | 63.4 MiB | `native/linux/x64` |
+| [jcode-macos-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-macos-aarch64.tar.gz) | 61.3 MiB | `native/darwin/arm64` |
+| [jcode-macos-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-macos-x86_64.tar.gz) | 66.6 MiB | `native/darwin/x64` |
+| [jcode-windows-aarch64.exe](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-aarch64.exe) | 128.0 MiB | `native/win/arm64` |
+| [jcode-windows-aarch64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-aarch64.tar.gz) | 49.6 MiB | `native/win/arm64` |
+| [jcode-windows-x86_64.exe](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-x86_64.exe) | 163.8 MiB | `native/win/x64` |
+| [jcode-windows-x86_64.tar.gz](https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-x86_64.tar.gz) | 56.5 MiB | `native/win/x64` |
+| [release-provenance.json](https://github.com/1jehuang/jcode/releases/download/v1.10.0/release-provenance.json) | 526 B | `other` |
+| [SHA256SUMS](https://github.com/1jehuang/jcode/releases/download/v1.10.0/SHA256SUMS) | 926 B | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for jcode lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:27:40Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:30:07Z._
