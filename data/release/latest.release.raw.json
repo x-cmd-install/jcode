@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 69074324,
       "digest": "sha256:3e6e99342990e96cc704d6512de2bec0a3bd67de0e425cb5689edb00dad32930",
-      "download_count": 42,
+      "download_count": 50,
       "created_at": "2026-12-19T13:30:14Z",
       "updated_at": "2026-12-19T13:30:18Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-freebsd-x86_64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 77099263,
       "digest": "sha256:9345b28ede59b6154555aef2675e0eeb6ec3a06499d490b71db3fe79c5c7b03e",
-      "download_count": 260,
+      "download_count": 327,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:48Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-linux-aarch64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 66975289,
       "digest": "sha256:b8188deb7f65b1297570bfff213e8e891538895ecf7719018e89810132c7372f",
-      "download_count": 2215,
+      "download_count": 2841,
       "created_at": "2026-12-19T13:25:49Z",
       "updated_at": "2026-12-19T13:25:52Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-linux-x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 64989187,
       "digest": "sha256:1e22ff92826da8984265ff16d21d7a068be12f999f6e30d1ff968f2c2ec5d6b8",
-      "download_count": 1170,
+      "download_count": 1364,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:48Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-macos-aarch64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 70456714,
       "digest": "sha256:8de9809338f791dedfc73f5ee86f9a558bba59bfe8dc2f722917e63cc190a790",
-      "download_count": 139,
+      "download_count": 161,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:48Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-macos-x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 134468608,
       "digest": "sha256:a1b3b73f380e48f92be80ad3f82e73de1f329c2dc2131354c237b69787b5078a",
-      "download_count": 114,
+      "download_count": 134,
       "created_at": "2026-12-19T13:25:48Z",
       "updated_at": "2026-12-19T13:25:53Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-aarch64.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 52359847,
       "digest": "sha256:4f38c2a2d5f2dbfe38c98e2d708ee01605d8782c37180feb034a649a62f54894",
-      "download_count": 111,
+      "download_count": 135,
       "created_at": "2026-12-19T13:25:48Z",
       "updated_at": "2026-12-19T13:25:52Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-aarch64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 172731392,
       "digest": "sha256:443edd98d1b571286c852f154462d040dbdde250e172370c89a166b92804a0d5",
-      "download_count": 3585,
+      "download_count": 4330,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:52Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-x86_64.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 59509479,
       "digest": "sha256:9bb8a9e75795326db91bec9f2406ce50d88a965c72136f08841bde7a3279e216",
-      "download_count": 279,
+      "download_count": 339,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:47Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-x86_64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 526,
       "digest": "sha256:ef961a96b94ae0501e4fd97c322700801d3a7d09632251daa14236955e67efc0",
-      "download_count": 113,
+      "download_count": 133,
       "created_at": "2026-12-19T13:25:54Z",
       "updated_at": "2026-12-19T13:25:54Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/release-provenance.json"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 926,
       "digest": "sha256:663dca765b9585f128a2fdb6068d5993661844ad72cf0be8c1048bb2fe93050e",
-      "download_count": 8020,
+      "download_count": 9467,
       "created_at": "2026-12-19T13:30:22Z",
       "updated_at": "2026-12-19T13:30:22Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/SHA256SUMS"
@@ -438,14 +438,14 @@
   "body": "### Highlights\n\n- Separate incomplete legacy sessions from priced telemetry and require transport evidence\n- Preserve missing lifecycle counters as NULL in D1 without changing response rollups\n- Preserve private root-worker prices and invalidate hosted serving evidence on every call and retry\n- Keep last-response receipts distinct from turn and session coverage across IPC, history, SDKs and UI\n- Count mixed cache prompts once in the picker and mark incomplete productivity reports\n- Settle hosted responses from successful terminals or the current local coordinator only\n- Negotiate and atomically recover native last-response counters independently of turn totals\n- Keep hosted dashboard previews out of replayed measurements and cost coverage\n\n**Full changelog**: https://github.com/1jehuang/jcode/compare/v1.11.6...v1.11.7\n\n<!-- jcode-platform-availability:start -->\n## Platform availability\n\n- Linux x86_64: available\n- Linux aarch64: available\n- macOS Apple Silicon: available\n- macOS Intel: available\n- Windows x86_64: available\n- Windows ARM64: available\n- FreeBSD x86_64: pending (attached when its build finishes)\n\nWindows executables are **unsigned**. Azure Artifact Signing is not configured and the repository's existing `WINDOWS_SIGNING_REQUIRED=false` override allowed unsigned publication. Windows may show publisher or SmartScreen warnings.\n<!-- jcode-platform-availability:end -->\n\n<!-- jcode-discord-part:v1.11.7:0af1218906c541f9a78c2b52b2e71fb14f70642a1ad741556c0d58c84b74d94f:1:sent:1583838023077077106 -->\n\n<!-- jcode-discord-announced:v1.11.7 -->\n",
   "reactions": {
     "url": "https://api.github.com/repos/1jehuang/jcode/releases/489080267/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 3,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
-    "rocket": 0,
+    "rocket": 1,
     "eyes": 0
   }
 }
