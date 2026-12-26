@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 69074324,
       "digest": "sha256:3e6e99342990e96cc704d6512de2bec0a3bd67de0e425cb5689edb00dad32930",
-      "download_count": 58,
+      "download_count": 71,
       "created_at": "2026-12-19T13:30:14Z",
       "updated_at": "2026-12-19T13:30:18Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-freebsd-x86_64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 77099263,
       "digest": "sha256:9345b28ede59b6154555aef2675e0eeb6ec3a06499d490b71db3fe79c5c7b03e",
-      "download_count": 362,
+      "download_count": 421,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:48Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-linux-aarch64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 66975289,
       "digest": "sha256:b8188deb7f65b1297570bfff213e8e891538895ecf7719018e89810132c7372f",
-      "download_count": 3400,
+      "download_count": 3701,
       "created_at": "2026-12-19T13:25:49Z",
       "updated_at": "2026-12-19T13:25:52Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-linux-x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 64989187,
       "digest": "sha256:1e22ff92826da8984265ff16d21d7a068be12f999f6e30d1ff968f2c2ec5d6b8",
-      "download_count": 1507,
+      "download_count": 1685,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:48Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-macos-aarch64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 70456714,
       "digest": "sha256:8de9809338f791dedfc73f5ee86f9a558bba59bfe8dc2f722917e63cc190a790",
-      "download_count": 184,
+      "download_count": 209,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:48Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-macos-x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 134468608,
       "digest": "sha256:a1b3b73f380e48f92be80ad3f82e73de1f329c2dc2131354c237b69787b5078a",
-      "download_count": 153,
+      "download_count": 168,
       "created_at": "2026-12-19T13:25:48Z",
       "updated_at": "2026-12-19T13:25:53Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-aarch64.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 52359847,
       "digest": "sha256:4f38c2a2d5f2dbfe38c98e2d708ee01605d8782c37180feb034a649a62f54894",
-      "download_count": 159,
+      "download_count": 186,
       "created_at": "2026-12-19T13:25:48Z",
       "updated_at": "2026-12-19T13:25:52Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-aarch64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 172731392,
       "digest": "sha256:443edd98d1b571286c852f154462d040dbdde250e172370c89a166b92804a0d5",
-      "download_count": 4993,
+      "download_count": 5688,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:52Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-x86_64.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 59509479,
       "digest": "sha256:9bb8a9e75795326db91bec9f2406ce50d88a965c72136f08841bde7a3279e216",
-      "download_count": 367,
+      "download_count": 424,
       "created_at": "2026-12-19T13:25:44Z",
       "updated_at": "2026-12-19T13:25:47Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-windows-x86_64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 526,
       "digest": "sha256:ef961a96b94ae0501e4fd97c322700801d3a7d09632251daa14236955e67efc0",
-      "download_count": 146,
+      "download_count": 161,
       "created_at": "2026-12-19T13:25:54Z",
       "updated_at": "2026-12-19T13:25:54Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/release-provenance.json"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 926,
       "digest": "sha256:663dca765b9585f128a2fdb6068d5993661844ad72cf0be8c1048bb2fe93050e",
-      "download_count": 10782,
+      "download_count": 11863,
       "created_at": "2026-12-19T13:30:22Z",
       "updated_at": "2026-12-19T13:30:22Z",
       "browser_download_url": "https://github.com/1jehuang/jcode/releases/download/v1.11.7/SHA256SUMS"
