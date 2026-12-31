@@ -33,27 +33,27 @@ Total: **1,257,780** lines of code across **3712** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.12.0` (2026-12-27)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 24,273 · **Forks**: 2,846 · **Open issues**: 1,978 · **Contributors**: 57
+- **Stars**: 24,301 · **Forks**: 2,849 · **Open issues**: 1,983 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 219 · **Open PRs**: 659 · **Closed issues**: 990 · **Open issues**: 988 · **Commits**: 14784
+- **Releases**: 260 · **Merged PRs**: 219 · **Open PRs**: 663 · **Closed issues**: 991 · **Open issues**: 992 · **Commits**: 14786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 33 | 1 | 383 | 40 | 326 | 2093 |
-| last60d | 2026-10-31 | 62 | 3 | 552 | 101 | 450 | 3332 |
-| 90d | 2026-10-01 | 75 | 40 | 609 | 226 | 520 | 4818 |
-| last180d | 2026-07-03 | 100 | 211 | 659 | 701 | 935 | 9493 |
-| 360d | 2026-01-04 | 100 | 219 | 659 | 990 | 988 | 16434 |
-| last720d | 2025-01-09 | 100 | 219 | 659 | 990 | 988 | 14784 |
+| 30d | 2026-12-01 | 26 | 1 | 381 | 39 | 328 | 2095 |
+| last60d | 2026-11-01 | 62 | 3 | 547 | 101 | 451 | 3334 |
+| 90d | 2026-10-02 | 74 | 32 | 612 | 218 | 520 | 4820 |
+| last180d | 2026-07-04 | 100 | 211 | 663 | 700 | 939 | 9495 |
+| 360d | 2026-01-05 | 100 | 219 | 663 | 991 | 992 | 16436 |
+| last720d | 2025-01-10 | 100 | 219 | 663 | 991 | 992 | 14786 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for jcode lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:19:09Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:13:06Z._
