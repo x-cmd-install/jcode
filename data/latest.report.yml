@@ -2,29 +2,29 @@ about:
   description: "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
   license: MIT
   homepage: https://jcode.sh
-  head: a90f59a
+  head: 07d8b14
   archived: false
-  latestVersion: "v1.12.1"
-  latestRelease: "v1.12.1"
+  latestVersion: "v1.12.3"
+  latestRelease: "v1.12.3"
   latestPrerelease: "selfdev-dda149fecaf6aafa0b054e208e535281f9e4aa6b"
-  collectedAt: 2027-01-01T07:34:49Z
+  collectedAt: 2027-01-02T07:11:50Z
 timeline:
   created: 2026-01-05
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2027-01-01
   lastRelease: 2027-01-01
   lastPrerelease: 2026-12-11
 popularity:
-  star: 24330
-  watcher: 117
-  fork: 2854
-  release: 261
+  star: 24361
+  watcher: 116
+  fork: 2858
+  release: 263
   contributor: 58
-  pullRequest: 1271
-  issue: 1988
+  pullRequest: 1280
+  issue: 1992
 language:
-  Rust: 47562790
-  Python: 2378151
+  Rust: 47758205
+  Python: 2400501
   Shell: 543661
   JavaScript: 436194
   TypeScript: 227406
@@ -40,82 +40,82 @@ language:
   Nix: 1209
   Dockerfile: 232
   RenderScript: 1
-totalBytes: 51308819
+totalBytes: 51526584
 recent:
   last30d:
-    since: 2026-12-02
-    release: 23
+    since: 2026-12-03
+    release: 24
     mergedPR: 1
-    openPR: 340
+    openPR: 342
     closedIssue: 39
-    openIssue: 316
-    commit: 2142
+    openIssue: 314
+    commit: 2157
   last60d:
-    since: 2026-11-02
-    release: 63
+    since: 2026-11-03
+    release: 62
     mergedPR: 3
-    openPR: 547
-    closedIssue: 96
-    openIssue: 452
-    commit: 3381
+    openPR: 549
+    closedIssue: 94
+    openIssue: 454
+    commit: 3396
   last90d:
-    since: 2026-10-03
-    release: 75
-    mergedPR: 24
-    openPR: 614
-    closedIssue: 205
-    openIssue: 520
-    commit: 4867
+    since: 2026-10-04
+    release: 77
+    mergedPR: 21
+    openPR: 618
+    closedIssue: 200
+    openIssue: 521
+    commit: 4882
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
     mergedPR: 211
-    openPR: 666
-    closedIssue: 698
-    openIssue: 943
-    commit: 9542
+    openPR: 670
+    closedIssue: 695
+    openIssue: 946
+    commit: 9557
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
     mergedPR: 219
-    openPR: 666
+    openPR: 670
     closedIssue: 992
-    openIssue: 996
-    commit: 16483
+    openIssue: 1000
+    commit: 16498
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 219
-    openPR: 666
+    openPR: 670
     closedIssue: 992
-    openIssue: 996
-    commit: 14833
+    openIssue: 1000
+    commit: 14848
 total:
-  release: 261
+  release: 263
   mergedPR: 219
-  openPR: 666
+  openPR: 670
   closedIssue: 992
-  openIssue: 996
-  commit: 14833
+  openIssue: 1000
+  commit: 14848
 ---
 path: /home/runner/.x-repo/github.com/1jehuang/jcode
-collectedAt: 2027-01-01T07:35:22Z
+collectedAt: 2027-01-02T07:12:12Z
 loc:
   Rust:
-    code: 1161472
-    comments: 35665
-    blanks: 83211
-    files: 3192
+    code: 1163485
+    comments: 35752
+    blanks: 83299
+    files: 3197
   Python:
-    code: 47071
-    comments: 1504
-    blanks: 6028
+    code: 47250
+    comments: 1509
+    blanks: 6040
     files: 235
   Json:
-    code: 20197
+    code: 20218
     comments: 0
     blanks: 0
-    files: 198
+    files: 199
   Sh:
     code: 11438
     comments: 1525
@@ -208,8 +208,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 27417
-    blanks: 7781
+    comments: 27458
+    blanks: 7786
     files: 231
   Text:
     code: 0
@@ -217,11 +217,11 @@ loc:
     blanks: 20
     files: 17
 total:
-  code: 1270137
-  comments: 127086
-  blanks: 106476
-  files: 4254
+  code: 1272350
+  comments: 127256
+  blanks: 106581
+  files: 4260
 ---
 
 ---
-{"id":506127275,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQz8JRs4eKuOr","tag_name":"v1.12.1","target_commitish":"master","name":"v1.12.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T04:32:28Z","updated_at":"2027-01-01T05:09:10Z","published_at":"2027-01-01T05:08:36Z","assets":[{"id":981954850,"node_id":"RA_kwDOQz8JRs46h3Ei","name":"jcode-freebsd-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":66435244,"digest":"sha256:d2fbf2c4ccfb0bfa6a57ccc0065669fac35fbdf4f6dd2c2f99d786f3dc91dec0","download_count":6,"created_at":"2027-01-01T05:07:58Z","updated_at":"2027-01-01T05:08:02Z"},{"id":981955230,"node_id":"RA_kwDOQz8JRs46h3Ke","name":"jcode-linux-aarch64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":74405164,"digest":"sha256:b69ea29a2eb55d74f2632ecfcc194a5d16b37d32f8506a8dbefd4afc93739b2b","download_count":16,"created_at":"2027-01-01T05:08:05Z","updated_at":"2027-01-01T05:08:21Z"},{"id":981954851,"node_id":"RA_kwDOQz8JRs46h3Ej","name":"jcode-linux-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":65159209,"digest":"sha256:057d74ad2de6665e26cb2fb112a272054d723d6e0f175237ad91761eb679973d","download_count":256,"created_at":"2027-01-01T05:07:59Z","updated_at":"2027-01-01T05:08:15Z"},{"id":981954848,"node_id":"RA_kwDOQz8JRs46h3Eg","name":"jcode-macos-aarch64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":63143716,"digest":"sha256:a52d5ce0713105c4b3e60f12e63368542942ad52352aa54310bae5ce98de6952","download_count":53,"created_at":"2027-01-01T05:07:58Z","updated_at":"2027-01-01T05:08:16Z"},{"id":981955563,"node_id":"RA_kwDOQz8JRs46h3Pr","name":"jcode-macos-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":68007692,"digest":"sha256:8bece75f771f04d4bef1fcb175f32b138adb7127e3ed9d282dc229d4bfab487f","download_count":6,"created_at":"2027-01-01T05:08:11Z","updated_at":"2027-01-01T05:08:14Z"},{"id":981954852,"node_id":"RA_kwDOQz8JRs46h3Ek","name":"jcode-windows-aarch64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":136670208,"digest":"sha256:f70dea5960c3231bf73943a67d46863e2b7c84106844d7460baa00c62a9a4f38","download_count":8,"created_at":"2027-01-01T05:07:59Z","updated_at":"2027-01-01T05:08:04Z"},{"id":981954849,"node_id":"RA_kwDOQz8JRs46h3Eh","name":"jcode-windows-aarch64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":53573992,"digest":"sha256:7a8821708398044cc05936dfe47e3c0616349edffe6714163a9e3cc98ec2ebe6","download_count":9,"created_at":"2027-01-01T05:07:58Z","updated_at":"2027-01-01T05:08:02Z"},{"id":981955102,"node_id":"RA_kwDOQz8JRs46h3Ie","name":"jcode-windows-x86_64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":173765632,"digest":"sha256:f28721122c3e8227595e9cb8c6d9da5778ed54fc878780d0d258f4670c969250","download_count":105,"created_at":"2027-01-01T05:08:03Z","updated_at":"2027-01-01T05:08:09Z"},{"id":981955126,"node_id":"RA_kwDOQz8JRs46h3I2","name":"jcode-windows-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":59802900,"digest":"sha256:e4d1bab8a7a58a48efc773c390df36206e62a76a5e23cf0b2d279a8d058d67f3","download_count":17,"created_at":"2027-01-01T05:08:03Z","updated_at":"2027-01-01T05:08:21Z"},{"id":981956159,"node_id":"RA_kwDOQz8JRs46h3Y_","name":"release-provenance.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":526,"digest":"sha256:91edb0882c68c4c730c4bcf10425713b14eec91a7a21703b09c5a4ab43e544f9","download_count":8,"created_at":"2027-01-01T05:08:22Z","updated_at":"2027-01-01T05:08:22Z"},{"id":981956368,"node_id":"RA_kwDOQz8JRs46h3cQ","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":926,"digest":"sha256:bbe9884b0e3c1d2dd253cbce0639615f32d4554c9ce4d8e9af8ac98173aec255","download_count":397,"created_at":"2027-01-01T05:08:26Z","updated_at":"2027-01-01T05:08:27Z"}],"body":"**Keep the same reply through a brief disconnect**\n\n### Highlights\n\n- If a device running your model briefly loses its Cloud connection, Jcode can rejoin the original request for up to 30 seconds without sending your prompt again\n- New Cloud sessions can use an existing authorized Cloud login when you have not chosen a model or provider and have no local credentials configured\n- On a compatible shared computer, Jcode can reconnect to a running Bash command or collect its result after a short outage without starting it twice\n\n### Improvements\n\n- Compatible workers keep the model request alive while a tool runs and return its original result if the connection drops during delivery\n- Background commands can keep their output, deadlines and task IDs across a supported Unix server reload\n- Explicit provider choices and local model endpoints keep using their configured routes\n- Long background waits return for a progress check without cancelling the work\n- Hosted chats can wait for a specific background task to finish instead of repeatedly asking for status\n\n### Fixes\n\n- If a hosted turn cannot confirm what ran, Jcode keeps the original record and asks you to check the result instead of silently repeating the work\n- A held follow-up no longer interrupts recovery of the original hosted reply\n- A failed optional video preview no longer needs to stop the model request\n- New and old clients and gateways still work together, with device inference recovery enabled only when both sides support it\n\n**Full changelog**: https://github.com/1jehuang/jcode/compare/v1.12.0...v1.12.1\n\n<!-- jcode-platform-availability:start -->\n## Platform availability\n\n- Linux x86_64: available\n- Linux aarch64: available\n- macOS Apple Silicon: available\n- macOS Intel: available\n- Windows x86_64: available\n- Windows ARM64: available\n- FreeBSD x86_64: available\n\nWindows executables are **unsigned**. Azure Artifact Signing is not configured and the repository's existing `WINDOWS_SIGNING_REQUIRED=false` override allowed unsigned publication. Windows may show publisher or SmartScreen warnings.\n<!-- jcode-platform-availability:end -->\n\n<!-- jcode-discord-part:v1.12.1:83e9340493dececfafe2244ea3c95df1f1272cdc4abdc0ab8455c87a2445117c:1:sent:1588423812095934547 -->\n\n<!-- jcode-discord-announced:v1.12.1 -->\n<!-- jcode-discord-gallery:jcode:v1.12.1:1588423812095934547:83e9340493dececfafe2244ea3c95df1f1272cdc4abdc0ab8455c87a2445117c -->\n"}
+{"id":506958656,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQz8JRs4eN5NA","tag_name":"v1.12.3","target_commitish":"master","name":"v1.12.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T22:09:16Z","updated_at":"2027-01-01T22:46:49Z","published_at":"2027-01-01T22:46:22Z","assets":[{"id":986300217,"node_id":"RA_kwDOQz8JRs46yb85","name":"jcode-freebsd-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":66604181,"digest":"sha256:5e5c138332b19ede4f4ba84d2cbef00bc91c28744ca21020ba1a8ea0a83511c5","download_count":5,"created_at":"2027-01-01T22:45:31Z","updated_at":"2027-01-01T22:45:38Z"},{"id":986300842,"node_id":"RA_kwDOQz8JRs46ycGq","name":"jcode-linux-aarch64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":74684505,"digest":"sha256:5b4668869ab99544dba72546f63e7d93555e51d110d884b1a5a1ecb68c2f86fa","download_count":22,"created_at":"2027-01-01T22:45:39Z","updated_at":"2027-01-01T22:45:58Z"},{"id":986300224,"node_id":"RA_kwDOQz8JRs46yb9A","name":"jcode-linux-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":65415128,"digest":"sha256:5cdd28d9d1df8e99a3dd6d43a7fa13a3059ca42a60aedc7cf3de5571d243f2bc","download_count":796,"created_at":"2027-01-01T22:45:31Z","updated_at":"2027-01-01T22:45:38Z"},{"id":986300220,"node_id":"RA_kwDOQz8JRs46yb88","name":"jcode-macos-aarch64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":63316102,"digest":"sha256:bae1a09098b59449624160c1f6fff43bd024891f0d21f7d074892f0eeb9b2de0","download_count":153,"created_at":"2027-01-01T22:45:31Z","updated_at":"2027-01-01T22:45:38Z"},{"id":986300860,"node_id":"RA_kwDOQz8JRs46ycG8","name":"jcode-macos-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":68232335,"digest":"sha256:1ecc1257543123a84e155581224eae6a1aee6d889d299b922e199822f146231b","download_count":10,"created_at":"2027-01-01T22:45:39Z","updated_at":"2027-01-01T22:45:58Z"},{"id":986300219,"node_id":"RA_kwDOQz8JRs46yb87","name":"jcode-windows-aarch64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":137473536,"digest":"sha256:0907a0f33ad588aa64ec5ddf0b2f88dadc710b07c4092a4f79c80bafced4a5c1","download_count":18,"created_at":"2027-01-01T22:45:31Z","updated_at":"2027-01-01T22:45:52Z"},{"id":986300225,"node_id":"RA_kwDOQz8JRs46yb9B","name":"jcode-windows-aarch64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":53753917,"digest":"sha256:419d2ce29a5b500411f62551abc5122f8fe7d5612ed7a877ded30776d8637db8","download_count":15,"created_at":"2027-01-01T22:45:31Z","updated_at":"2027-01-01T22:45:37Z"},{"id":986300727,"node_id":"RA_kwDOQz8JRs46ycE3","name":"jcode-windows-x86_64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":172760064,"digest":"sha256:8513accdc4e62ebeeb1ea0c1dd89a2b5d1c82acfc09f915627099c4a4adff0bc","download_count":411,"created_at":"2027-01-01T22:45:37Z","updated_at":"2027-01-01T22:45:56Z"},{"id":986300833,"node_id":"RA_kwDOQz8JRs46ycGh","name":"jcode-windows-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":59698811,"digest":"sha256:abe01f703ef659fa169b8062c0334ec72d3cfe4fc1356e194bb0bcf535a56c04","download_count":33,"created_at":"2027-01-01T22:45:39Z","updated_at":"2027-01-01T22:45:43Z"},{"id":986302272,"node_id":"RA_kwDOQz8JRs46ycdA","name":"release-provenance.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":526,"digest":"sha256:a63141eb530939da8a15a6c96b55ba0749e4f59524e4a275032add4e36562c1e","download_count":11,"created_at":"2027-01-01T22:46:00Z","updated_at":"2027-01-01T22:46:00Z"},{"id":986302655,"node_id":"RA_kwDOQz8JRs46yci_","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":926,"digest":"sha256:4f4a20334af5ce369a6f9f8d8af872689ece1af3aad4463a9592649d187453a8","download_count":1326,"created_at":"2027-01-01T22:46:05Z","updated_at":"2027-01-01T22:46:05Z"}],"body":"**Keep the right account signed in**\n\n### Highlights\n\n- Jcode checks your subscription with the account you just approved, even if your shell still has an older API key\n- Switching providers in one session no longer changes which credentials another session uses\n\n### Improvements\n\n- After a successful account login, Jcode asks the running server to reload your saved credentials\n- If JCODE_API_KEY would override your saved login on the next launch, Jcode tells you how to unset it\n\n### Fixes\n\n- A rejected shell key or a late response from an earlier login no longer clears a different saved account\n- Canceling sign-in before approval no longer signals a successful login to the running server\n\n**Full changelog**: https://github.com/1jehuang/jcode/compare/v1.12.2...v1.12.3\n\n<!-- jcode-platform-availability:start -->\n## Platform availability\n\n- Linux x86_64: available\n- Linux aarch64: available\n- macOS Apple Silicon: available\n- macOS Intel: available\n- Windows x86_64: available\n- Windows ARM64: available\n- FreeBSD x86_64: available\n\nWindows executables are **unsigned**. Azure Artifact Signing is not configured and the repository's existing `WINDOWS_SIGNING_REQUIRED=false` override allowed unsigned publication. Windows may show publisher or SmartScreen warnings.\n<!-- jcode-platform-availability:end -->\n\n<!-- jcode-discord-part:v1.12.3:9f16ff10f7b17aa7f06d785d9628145748875fa99c574f1c949c4178583216e7:1:sent:1588689974784696434 -->\n\n<!-- jcode-discord-announced:v1.12.3 -->\n<!-- jcode-discord-gallery:jcode:v1.12.3:1588689974784696434:9f16ff10f7b17aa7f06d785d9628145748875fa99c574f1c949c4178583216e7 -->\n"}

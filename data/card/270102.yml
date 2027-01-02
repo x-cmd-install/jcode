@@ -1,0 +1,226 @@
+about:
+  description: "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+  license: MIT
+  homepage: https://jcode.sh
+  head: 07d8b14
+  archived: false
+  latestVersion: "v1.12.3"
+  latestRelease: "v1.12.3"
+  latestPrerelease: "selfdev-dda149fecaf6aafa0b054e208e535281f9e4aa6b"
+  collectedAt: 2027-01-02T07:11:50Z
+timeline:
+  created: 2026-01-05
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 2026-12-11
+popularity:
+  star: 24361
+  watcher: 116
+  fork: 2858
+  release: 263
+  contributor: 58
+  pullRequest: 1280
+  issue: 1992
+language:
+  Rust: 47758205
+  Python: 2400501
+  Shell: 543661
+  JavaScript: 436194
+  TypeScript: 227406
+  PowerShell: 110880
+  TLA: 16780
+  Lean: 8059
+  Swift: 7352
+  C: 7238
+  CSS: 3347
+  C++: 2703
+  HTML: 1589
+  Perl: 1227
+  Nix: 1209
+  Dockerfile: 232
+  RenderScript: 1
+totalBytes: 51526584
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 24
+    mergedPR: 1
+    openPR: 342
+    closedIssue: 39
+    openIssue: 314
+    commit: 2157
+  last60d:
+    since: 2026-11-03
+    release: 62
+    mergedPR: 3
+    openPR: 549
+    closedIssue: 94
+    openIssue: 454
+    commit: 3396
+  last90d:
+    since: 2026-10-04
+    release: 77
+    mergedPR: 21
+    openPR: 618
+    closedIssue: 200
+    openIssue: 521
+    commit: 4882
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 211
+    openPR: 670
+    closedIssue: 695
+    openIssue: 946
+    commit: 9557
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 219
+    openPR: 670
+    closedIssue: 992
+    openIssue: 1000
+    commit: 16498
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 219
+    openPR: 670
+    closedIssue: 992
+    openIssue: 1000
+    commit: 14848
+total:
+  release: 263
+  mergedPR: 219
+  openPR: 670
+  closedIssue: 992
+  openIssue: 1000
+  commit: 14848
+---
+path: /home/runner/.x-repo/github.com/1jehuang/jcode
+collectedAt: 2027-01-02T07:12:12Z
+loc:
+  Rust:
+    code: 1163485
+    comments: 35752
+    blanks: 83299
+    files: 3197
+  Python:
+    code: 47250
+    comments: 1509
+    blanks: 6040
+    files: 235
+  Json:
+    code: 20218
+    comments: 0
+    blanks: 0
+    files: 199
+  Sh:
+    code: 11438
+    comments: 1525
+    blanks: 1255
+    files: 101
+  JavaScript:
+    code: 8811
+    comments: 658
+    blanks: 689
+    files: 37
+  TypeScript:
+    code: 4791
+    comments: 763
+    blanks: 433
+    files: 28
+  Svg:
+    code: 3041
+    comments: 0
+    blanks: 0
+    files: 8
+  Toml:
+    code: 2903
+    comments: 437
+    blanks: 542
+    files: 107
+  Sql:
+    code: 2799
+    comments: 516
+    blanks: 130
+    files: 48
+  PowerShell:
+    code: 2124
+    comments: 99
+    blanks: 292
+    files: 7
+  Html:
+    code: 525
+    comments: 8
+    blanks: 343
+    files: 4
+  Bash:
+    code: 260
+    comments: 45
+    blanks: 17
+    files: 3
+  Lean:
+    code: 175
+    comments: 8
+    blanks: 37
+    files: 2
+  C:
+    code: 158
+    comments: 16
+    blanks: 19
+    files: 1
+  Swift:
+    code: 143
+    comments: 24
+    blanks: 15
+    files: 1
+  Css:
+    code: 142
+    comments: 0
+    blanks: 17
+    files: 1
+  ForgeConfig:
+    code: 138
+    comments: 0
+    blanks: 0
+    files: 28
+  Bitbake:
+    code: 80
+    comments: 3
+    blanks: 11
+    files: 2
+  Nix:
+    code: 36
+    comments: 3
+    blanks: 4
+    files: 1
+  Autoconf:
+    code: 14
+    comments: 4
+    blanks: 6
+    files: 1
+  Dockerfile:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 27458
+    blanks: 7786
+    files: 231
+  Text:
+    code: 0
+    comments: 9042
+    blanks: 20
+    files: 17
+total:
+  code: 1272350
+  comments: 127256
+  blanks: 106581
+  files: 4260
+---
+
+---
